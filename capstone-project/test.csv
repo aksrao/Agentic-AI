@@ -1,0 +1,392 @@
+instruction,intent,category
+need help to shop several of ur item,place_order,ORDER
+i need assistance trying to update the shipping address,change_shipping_address,SHIPPING
+I do not know how to check the cancellation  penalties,check_cancellation_fee,CANCEL
+want assistance to see the payment modalities,check_payment_methods,PAYMENT
+how can I get information about opening a standard account?,create_account,ACCOUNT
+I do not know how to see the status of order {{Order Number}},track_order,ORDER
+need help editing m address,change_shipping_address,SHIPPING
+how do I see at what time I can call customer support?,contact_customer_service,CONTACT
+using standard accouny,switch_account,ACCOUNT
+I cannot afford order {{Order Number}},cancel_order,ORDER
+speaking with assistant,contact_human_agent,CONTACT
+wanna see what shipment methods i can choose how do i do it,delivery_options,DELIVERY
+I can't check if there is anything wrong with my rebate,track_refund,REFUND
+I have an issue submitting the secondray delivery address,set_up_shipping_address,SHIPPING
+can i place an order from {{Delivery City}},delivery_options,DELIVERY
+have a problem with creating my platinum account,create_account,ACCOUNT
+I do not know what I need to do to send some damn feedback,review,FEEDBACK
+I have to check if there are any updates on the restitution,track_refund,REFUND
+help me to acquire some of your article,place_order,ORDER
+track order {{Order Number}},track_order,ORDER
+repor sign-up problems,registration_problems,ACCOUNT
+is it possible to see the bills from {{Person Name}}?,check_invoice,INVOICE
+assistance opening user account,registration_problems,ACCOUNT
+I have to create a premium account for my fiance,create_account,ACCOUNT
+where can i report issues with payment,payment_issue,PAYMENT
+can you help me report troubles with payment?,payment_issue,PAYMENT
+can ya help me to send some feedback about a service,review,FEEDBACK
+show me in which situations can I ask for reimbursements,check_refund_policy,REFUND
+how to see ur allowed payment modalities,check_payment_methods,PAYMENT
+need help seeing the early exig fee,check_cancellation_fee,CANCEL
+I am waiting for a restitution of {{Currency Symbol}}{{Refund Amount}},track_refund,REFUND
+how to shop a few of ur article,place_order,ORDER
+I don't know what I have to do to remove my platinum account,delete_account,ACCOUNT
+need assistance changing the details on my profile,edit_account,ACCOUNT
+update details on gold account,edit_account,ACCOUNT
+I am trying to see the status of order {{Order Number}},track_order,ORDER
+I want help cancelling my subscription to your newsletter,newsletter_subscription,SUBSCRIPTION
+what do I need to do to order something?,place_order,ORDER
+can you tell me at what time I can call customer assistance?,contact_customer_service,CONTACT
+how can I purchase several of your article?,place_order,ORDER
+is it possible to get rebates of money?,get_refund,REFUND
+can you help me see what hours I can call customer support?,contact_customer_service,CONTACT
+I need assistance to enter another shipping address,set_up_shipping_address,SHIPPING
+order status,track_order,ORDER
+I do not know what to do to report an error with payment,payment_issue,PAYMENT
+I want help restoring my user account PIN,recover_password,ACCOUNT
+what do I need to do to check the shipment options?,delivery_options,DELIVERY
+help me download the bill from {{Person Name}},get_invoice,INVOICE
+I want assistance locating my invoices from {{Person Name}},check_invoice,INVOICE
+od ya deliver to {{Delivery Country}},delivery_options,DELIVERY
+I want somebody,contact_human_agent,CONTACT
+want help notifying of a trouble with payment,payment_issue,PAYMENT
+I want informatoin about the cancellation of my {{Account Type}} account,delete_account,ACCOUNT
+wanna see my bill from {{Person Name}},check_invoice,INVOICE
+I am looking for information about a delivery address change,change_shipping_address,SHIPPING
+ohw do I check how soon can I expect the item?,delivery_period,DELIVERY
+I want help speaking to customer service,contact_customer_service,CONTACT
+i want help talking with somebody,contact_human_agent,CONTACT
+is it possible to obtain a damn restitution of my money?,get_refund,REFUND
+i dont know how i can notify of a trouble with payments,payment_issue,PAYMENT
+i need information about delivery periods,delivery_period,DELIVERY
+"I have got to check what shipment methods I have, help me",delivery_options,DELIVERY
+help me to check when will my article arrive,delivery_period,DELIVERY
+correct data on premium account,edit_account,ACCOUNT
+i want help writing a comment about ur services,review,FEEDBACK
+how to change order {{Order Number}}?,change_order,ORDER
+"I have to see the ETA of the order {{Order Number}}, how to do it?",track_order,ORDER
+where do i download my goddamn invoices from {{Person Name}},get_invoice,INVOICE
+assistance receiving the company newsletter,newsletter_subscription,SUBSCRIPTION
+where doI send feedback about your company?,review,FEEDBACK
+assistance seeing what shipment methods you offer,delivery_options,DELIVERY
+how do I create a {{Account Type}} account for my daughter?,create_account,ACCOUNT
+i do not know how i can see the cancellation charge,check_cancellation_fee,CANCEL
+what do I have to do to see my compensation current status?,track_refund,REFUND
+problems with cancelling order {{Order Number}},cancel_order,ORDER
+can ushow me the withdrawal penalties,check_cancellation_fee,CANCEL
+how can I find bill #00108?,check_invoice,INVOICE
+i do not know what i have to do to ask for a rebate of money,get_refund,REFUND
+I want to check when my item is going to arrive,delivery_period,DELIVERY
+how do i shop some products,place_order,ORDER
+get invoices from last purchase,get_invoice,INVOICE
+I have to check in which cases can I request a refund,check_refund_policy,REFUND
+I need assistance to notify of problems with a sign-up,registration_problems,ACCOUNT
+i ned help to talk to an operator,contact_human_agent,CONTACT
+want assistance to notify of an erro with payment,payment_issue,PAYMENT
+is there an address to submit an opinion for ur company,review,FEEDBACK
+there are problems setting another shipping address up,set_up_shipping_address,SHIPPING
+I have to see the termination fee,check_cancellation_fee,CANCEL
+I need help to download the invoice,get_invoice,INVOICE
+assistance to check in what cases can I ask to be refunded,check_refund_policy,REFUND
+how can I check the available payment modalities?,check_payment_methods,PAYMENT
+want hepl regarding my signup,registration_problems,ACCOUNT
+need to inform of problems with online payment,payment_issue,PAYMENT
+i have got to see the status of my newsletter subvscription,newsletter_subscription,SUBSCRIPTION
+need assistance to get my invoice #85632,get_invoice,INVOICE
+"I want to send my feedback, I need assistance",review,FEEDBACK
+wanna swap some items of order {{Order Number}},change_order,ORDER
+where could i check order {{Order Number}} fucking curent status,track_order,ORDER
+I have to list your goddamn available payment modalities,check_payment_methods,PAYMENT
+"I want to remove an item from order {{Order Number}}, I need hepl",change_order,ORDER
+i don want order {{Order Number}} I'd like to cancel it,cancel_order,ORDER
+can you help me track order {{Order Number}}?,track_order,ORDER
+want help to know if there is anything wrong with the refund,track_refund,REFUND
+help me check how long it takes for the parcel to arrive,delivery_period,DELIVERY
+want helpmaking a consumer reclamation against ur company,complaint,FEEDBACK
+is it possible to place an order from {{Delivery City}} ?,delivery_options,DELIVERY
+get refund,get_refund,REFUND
+problems with swapping a product of purchase {{Order Number}},change_order,ORDER
+I don't know how I can talk to cstomer support,contact_customer_service,CONTACT
+I need to see in which cases can I ask for reimbursements,check_refund_policy,REFUND
+I need help to notify of an error with payments,payment_issue,PAYMENT
+how do I use the {{Account Category}} account?,switch_account,ACCOUNT
+I do not know how to list your allowed payment methods,check_payment_methods,PAYMENT
+I want to update my user profile,edit_account,ACCOUNT
+where to check at wnat time customer assistance available is,contact_customer_service,CONTACT
+would it be possible to speak to someone?,contact_human_agent,CONTACT
+I need help to enter the secondaryshipping address,set_up_shipping_address,SHIPPING
+I need assistance notifying of a problem with online payment,payment_issue,PAYMENT
+updating purchase {{Order Number}},change_order,ORDER
+I have got to see in which situations can Irequest a refund,check_refund_policy,REFUND
+i dont know how to switch to the standard account,switch_account,ACCOUNT
+could I see the goddamn available payment methods?,check_payment_methods,PAYMENT
+where do I order some items?,place_order,ORDER
+can you help me listing your allowed payment methods?,check_payment_methods,PAYMENT
+what do I need to do to see bill #37777?,check_invoice,INVOICE
+I cannot subscribe to youir newsletter,newsletter_subscription,SUBSCRIPTION
+can you help me see the early exit penalties?,check_cancellation_fee,CANCEL
+update info on pro account,edit_account,ACCOUNT
+how can I see if there is anything new on my compensation?,track_refund,REFUND
+can you help me seeing when my article is going to arrive?,delivery_period,DELIVERY
+how can i list the allowedd payment options,check_payment_methods,PAYMENT
+problem with {{Account Type}} account removals,delete_account,ACCOUNT
+want help leaving a coment for ur products,review,FEEDBACK
+what do I have to do to see the early exit fee?,check_cancellation_fee,CANCEL
+I do not know how I could check the ETA of purchase {{Order Number}},track_order,ORDER
+I need help to notiyf of a registration problem,registration_problems,ACCOUNT
+i want help acquiring an article,place_order,ORDER
+cancel {{Account Category}} acount,delete_account,ACCOUNT
+I have got to file a complaint against your company,complaint,FEEDBACK
+refunding {{Refund Amount}}  dollars,get_refund,REFUND
+I need assistance to restore the password of my profile,recover_password,ACCOUNT
+can ya help me to modify the delivery address,change_shipping_address,SHIPPING
+"I paid {{Currency Symbol}}{{Refund Amount}} for these articles, I have to obtain a rebate",get_refund,REFUND
+how to download the bills from {{Person Name}}?,get_invoice,INVOICE
+modifying info on platinum account,edit_account,ACCOUNT
+want help making an customer claim against your business,complaint,FEEDBACK
+what do i have todo to find invoice #37777,check_invoice,INVOICE
+I want to check at what time customer support available is,contact_customer_service,CONTACT
+can you help me seeing when my product is going to arrive?,delivery_period,DELIVERY
+deleting pro account,delete_account,ACCOUNT
+i want assistance listing the payment methods,check_payment_methods,PAYMENT
+edit details on {{Account Category}} account,edit_account,ACCOUNT
+I do not know how to request a refund of my money,get_refund,REFUND
+need to write a review about ur company how can i do it,review,FEEDBACK
+"I cannot create a user, help to inform of a signup problem",registration_problems,ACCOUNT
+"my goddamn delivery address has changed, change it",change_shipping_address,SHIPPING
+I want assistance to take a quick look at bill #85632,check_invoice,INVOICE
+help me see your allowed payment options,check_payment_methods,PAYMENT
+I don't know how to leave some feedback,review,FEEDBACK
+I have a problem entering the secindary shipping address,set_up_shipping_address,SHIPPING
+need to make a consumer reclamation against ur organization,complaint,FEEDBACK
+need help to set up my secondary delivery address,set_up_shipping_address,SHIPPING
+I need assistance to send my feedback for your company,review,FEEDBACK
+i  have lost my account access key where can i recover it,recover_password,ACCOUNT
+where could i update the adress,change_shipping_address,SHIPPING
+error with sign-up,registration_problems,ACCOUNT
+have a questiin about the removal of a {{Account Type}} account,delete_account,ACCOUNT
+remove premium account,delete_account,ACCOUNT
+I have got to get my bill from {{Person Name}},get_invoice,INVOICE
+I need help to inform of errors with online payment,payment_issue,PAYMENT
+help touse the {{Account Category}} profile,switch_account,ACCOUNT
+i want assistance downloading the bills from {{Person Name}},get_invoice,INVOICE
+I want to update my address,change_shipping_address,SHIPPING
+I don't know what I have to do to download my invoice #12588,get_invoice,INVOICE
+i do not know whzt to do to inform of a problem with payment,payment_issue,PAYMENT
+"I would like to shop some of your product, how to do it?",place_order,ORDER
+I need help making a complaint,complaint,FEEDBACK
+"I am waiting for a compensation of {{Currency Symbol}}{{Refund Amount}}, was it processed",track_refund,REFUND
+I don't know how to contact a person,contact_human_agent,CONTACT
+i have to look for the bill from ten months ago,check_invoice,INVOICE
+want help to see the withdrawal charges,check_cancellation_fee,CANCEL
+i call to check when my parcel is gonna arive,delivery_period,DELIVERY
+download bill from {{Person Name}},get_invoice,INVOICE
+will you transfer to me somebody?,contact_human_agent,CONTACT
+I don't know what I need to do to cancel the premium account,delete_account,ACCOUNT
+can you direct to me a person?,contact_human_agent,CONTACT
+i dont know how i can unsubscribe from ur company newsletter,newsletter_subscription,SUBSCRIPTION
+I need to swap an item of purchase {{Order Number}},change_order,ORDER
+editing {{Account Category}} account,edit_account,ACCOUNT
+how can I cancel the {{Account Category}} account?,delete_account,ACCOUNT
+i dont know what i have to do to speak to an assistant,contact_human_agent,CONTACT
+i have a tyrouble modifying my address,change_shipping_address,SHIPPING
+"I lost my invoice from {{Person Name}}, find it for me",check_invoice,INVOICE
+tell me more about updating the delivery address,change_shipping_address,SHIPPING
+can you help me obtaining refunds?,get_refund,REFUND
+i expect a damn restitution of {{Currency Symbol}}{{Refund Amount}},track_refund,REFUND
+i do not know what to do to switch to the {{Account Type}} account,switch_account,ACCOUNT
+retrieve my user password,recover_password,ACCOUNT
+need assistance seeing the payment methods,check_payment_methods,PAYMENT
+I don't know what I need to do to speak to customer service,contact_customer_service,CONTACT
+I want a {{Account Type}} account,create_account,ACCOUNT
+i try ot order a few of ur item,place_order,ORDER
+assistance to submit a different shipping address,set_up_shipping_address,SHIPPING
+I am trying to change my delivery address,change_shipping_address,SHIPPING
+I can't receive the damn corporate newsletter,newsletter_subscription,SUBSCRIPTION
+i need help to see the cancellation penalty,check_cancellation_fee,CANCEL
+how can I make a complaint against your company?,complaint,FEEDBACK
+can ya help me see the early termination fee,check_cancellation_fee,CANCEL
+what do i have to do to report errors with payments,payment_issue,PAYMENT
+help me ask for a compensation,get_refund,REFUND
+create new {{Account Type}} account for daughter,create_account,ACCOUNT
+I want assistance to list the accepted payment methods,check_payment_methods,PAYMENT
+issue submitting a secondary shipping address,set_up_shipping_address,SHIPPING
+i need help cancelling the company newsletter subsrciption,newsletter_subscription,SUBSCRIPTION
+I need help to ask for a compensation of my money,get_refund,REFUND
+I don't know how I can see your refund policy,check_refund_policy,REFUND
+"I would like to make a bloody complaint, could you help me?",complaint,FEEDBACK
+assistance checking the restitution current status,track_refund,REFUND
+do ya deliver to {{Delivery Country}},delivery_options,DELIVERY
+i do ont know how to send fucking feedback for a service,review,FEEDBACK
+"I do not want this item, I try to cancel order {{Order Number}}",cancel_order,ORDER
+i missed several items in purchase {{Order Number}},change_order,ORDER
+how to see how long it takes for my delivery to arrive?,delivery_period,DELIVERY
+I want to make a consumer claim,complaint,FEEDBACK
+i cant enter a secondary shipping address,set_up_shipping_address,SHIPPING
+where do i inform  of problems with a registration,registration_problems,ACCOUNT
+what do I need to do to check the withdrawal fees?,check_cancellation_fee,CANCEL
+can ya help me cancel order {{Order Number}},cancel_order,ORDER
+i mised some items in purchase {{Order Number}} can i add them,change_order,ORDER
+what do I have to do to get the bill from {{Person Name}}?,get_invoice,INVOICE
+i have to see at what time i can contact customer service,contact_customer_service,CONTACT
+I'm experiencing a registration error,registration_problems,ACCOUNT
+updating information on {{Account Category}} account,edit_account,ACCOUNT
+where to send feedback about a product?,review,FEEDBACK
+I can't submit a new shipping address,set_up_shipping_address,SHIPPING
+I don't know how I can submit some feedback,review,FEEDBACK
+I need help to find my damn invoice from {{Person Name}},check_invoice,INVOICE
+wanna order a few of ur article,place_order,ORDER
+what do i have to do to notify of a problem with a sign-up,registration_problems,ACCOUNT
+where to change to the {{Account Type}} account?,switch_account,ACCOUNT
+help me check ur available payment options,check_payment_methods,PAYMENT
+adding article to order {{Order Number}},change_order,ORDER
+where do I lodge a claim against your business?,complaint,FEEDBACK
+help me see under which circumstances can i request a refund,check_refund_policy,REFUND
+wanna use the {{Account Type}} account i need help,switch_account,ACCOUNT
+where to file a customer reclamation against your company ?,complaint,FEEDBACK
+close {{Account Type}} account,delete_account,ACCOUNT
+I do not know how I can see the cancellation fees,check_cancellation_fee,CANCEL
+i do not know what i need to do to download the bioll #12588,get_invoice,INVOICE
+change to freemium acount,switch_account,ACCOUNT
+want help retrieving the pwd of my user account,recover_password,ACCOUNT
+I need to recover my profile password,recover_password,ACCOUNT
+i do not know how to edit my delivery address,change_shipping_address,SHIPPING
+need assistance to cancel order {{Order Number}},cancel_order,ORDER
+want help to change several items of purchase {{Order Number}},change_order,ORDER
+I have to chat with a livbe agent,contact_human_agent,CONTACT
+help me contact customer assistance,contact_customer_service,CONTACT
+assistance seeing when my purchase is going to arrive,delivery_period,DELIVERY
+i need help to get my invoices from {{Person Name}},get_invoice,INVOICE
+I dp not know how to cancel order {{Order Number}},cancel_order,ORDER
+i need assistance to see when will my product arrive,delivery_period,DELIVERY
+"I bought some articles, how to cancel order {{Order Number}}?",cancel_order,ORDER
+is it possible to list the available payment modalities ?,check_payment_methods,PAYMENT
+can you give me information about the damn shipment options?,delivery_options,DELIVERY
+I do not know what to ddo to update the address,change_shipping_address,SHIPPING
+I call to makle a customer claim against your business,complaint,FEEDBACK
+is it possible to create a standard account?,create_account,ACCOUNT
+help seeing your money back  policy,check_refund_policy,REFUND
+"I ain't registered, I have got to open a {{Account Type}} account",create_account,ACCOUNT
+i have a issue entering my secondary delivery address,set_up_shipping_address,SHIPPING
+i have to inform of troubles with online payment,payment_issue,PAYMENT
+i dont know how to cancel purchase {{Order Number}},cancel_order,ORDER
+need help downloading the invoices from {{Person Name}},get_invoice,INVOICE
+where could I submit the shipping address?,set_up_shipping_address,SHIPPING
+i dont know what i need to do to cancel my standard account,delete_account,ACCOUNT
+"I have got to talk to customer service, how can I do it?",contact_customer_service,CONTACT
+I try to change to the {{Account Type}} account,switch_account,ACCOUNT
+check in which cases can I ask for a fucking reimbursement,check_refund_policy,REFUND
+help to see in what cases can i request my money back,check_refund_policy,REFUND
+what do I have to do to restore my user account key?,recover_password,ACCOUNT
+I am waiting for an rebate of {{Currency Symbol}}{{Refund Amount}},track_refund,REFUND
+i try to see ur reimbursement policy,check_refund_policy,REFUND
+I am waiting for a reimbursement of {{Refund Amount}} dollars,track_refund,REFUND
+check bills from {{Person Name}},check_invoice,INVOICE
+is it possible to get my bill #00108?,get_invoice,INVOICE
+i do not know how i can obtain compensations of my money,get_refund,REFUND
+I don't know what to do to sign up to your newsletter,newsletter_subscription,SUBSCRIPTION
+can you help me to take a quick look at my bill #85632?,check_invoice,INVOICE
+"I need to unsubscribe from your newsletter, how can I do it?",newsletter_subscription,SUBSCRIPTION
+I want assistance to request reimbursements of my money,get_refund,REFUND
+need assistance cancelling purchase {{Order Number}},cancel_order,ORDER
+do you shp to {{Delivery City}}?,delivery_options,DELIVERY
+how to reset my profile pin,recover_password,ACCOUNT
+how do I retrieve the password of my user profile?,recover_password,ACCOUNT
+help checking in which cases can I ask to be reimbursed,check_refund_policy,REFUND
+i have a question about opening pro accounts,create_account,ACCOUNT
+i dont know how to inform of a payment problem,payment_issue,PAYMENT
+where do I buy something?,place_order,ORDER
+I need assistance to chat with a human agent,contact_human_agent,CONTACT
+check status of order,track_order,ORDER
+I need assistance to notify of an error with online payments,payment_issue,PAYMENT
+i try to chat with a live agent,contact_human_agent,CONTACT
+could you help me cancelling the standard account?,delete_account,ACCOUNT
+will umail me the bills from {{Person Name}},get_invoice,INVOICE
+I am trying to check what hours I can call customer support,contact_customer_service,CONTACT
+"I am unhappy with your work, I want to file a consumer claim",complaint,FEEDBACK
+I want help seeing how soonj can I expect my parcel,delivery_period,DELIVERY
+i want information about the removal of a standard account,delete_account,ACCOUNT
+i have to list the available  payment options,check_payment_methods,PAYMENT
+i do not know how to check my refund current status,track_refund,REFUND
+"I have to correct purchase {{Order Number}}, I need assistance",change_order,ORDER
+could uhelp me switch  some articles of order {{Order Number}},change_order,ORDER
+I do not know what I have to do to speak with an operator,contact_human_agent,CONTACT
+how could i purchase some fucking articles,place_order,ORDER
+I don't know how to inform of sign-up errrors,registration_problems,ACCOUNT
+need help to set my delivery address up,set_up_shipping_address,SHIPPING
+i dont have a {{Account Category}} account eyt i need to sign up,create_account,ACCOUNT
+can you tell me more about updating my delivery address?,change_shipping_address,SHIPPING
+help informing of a problem with sign-up,registration_problems,ACCOUNT
+chnge data on {{Account Type}} account,edit_account,ACCOUNT
+"I have got to edit my goddamn account, could you help me?",edit_account,ACCOUNT
+I do not know what I have to do to chat with a human agent,contact_human_agent,CONTACT
+what do i need to do to get my invoices from {{Person Name}},get_invoice,INVOICE
+how can I check the ETA of the purchase {{Order Number}}?,track_order,ORDER
+help leaving feedback for your products,review,FEEDBACK
+can I check the shipment options?,delivery_options,DELIVERY
+can you help me leave an opinion foor a product?,review,FEEDBACK
+I try to see what hours customer service aailable is,contact_customer_service,CONTACT
+can I create a different bloody {{Account Type}} account for my father?,create_account,ACCOUNT
+"I have to enter a new shipping address, how do I do it?",set_up_shipping_address,SHIPPING
+I need to check in which cases can I ask for a reimbursement,check_refund_policy,REFUND
+show cancellation charges,check_cancellation_fee,CANCEL
+need to create an {{Account Category}} account,create_account,ACCOUNT
+i dont know how to change to the premium account,switch_account,ACCOUNT
+how do I create a bloody {{Account Category}} account for my father?,create_account,ACCOUNT
+"I have to see my refund current status, will you help me?",track_refund,REFUND
+"I need to order several articles, can you help me?",place_order,ORDER
+help seeing what shipping options you offer,delivery_options,DELIVERY
+"I ain't registered, I want to create a pro account",create_account,ACCOUNT
+wanna see how soon can i expect my parcel i need assistance,delivery_period,DELIVERY
+do you ship  to {{Delivery Country}}?,delivery_options,DELIVERY
+I don't know how to change to the pro account,switch_account,ACCOUNT
+how can i get information about creating standard accounts,create_account,ACCOUNT
+show me purchase {{Order Number}} statud,track_order,ORDER
+is it plssible to order from {{Delivery Country}}?,delivery_options,DELIVERY
+i can check the status of my company newsletter subscription,newsletter_subscription,SUBSCRIPTION
+how do i see at what time customer support availabl is,contact_customer_service,CONTACT
+add article to order {{Order Number}},change_order,ORDER
+errors setting up a secondary shipping address,set_up_shipping_address,SHIPPING
+need to update my user information how can i do it,edit_account,ACCOUNT
+assistance to recover the key of my user profile,recover_password,ACCOUNT
+can ya help me to see ur allowed payment methods,check_payment_methods,PAYMENT
+are the charges of ur services reimbursable,check_refund_policy,REFUND
+i want assistance to change my delivery address,change_shipping_address,SHIPPING
+wqhere to obtain rebates of money,get_refund,REFUND
+how can I locate the invoice #37777?,check_invoice,INVOICE
+help me reset my user profile password,recover_password,ACCOUNT
+I need help opening a new goddamn gold account,create_account,ACCOUNT
+I have to conract customer assistance,contact_customer_service,CONTACT
+purchase {{Order Number}} status,track_order,ORDER
+I want assistance seeing when my item is going to arrive,delivery_period,DELIVERY
+i want help talking with an agent,contact_human_agent,CONTACT
+I'm trying to report errors with signup,registration_problems,ACCOUNT
+open another premium account for mum,create_account,ACCOUNT
+"I have to see my bill, help me",check_invoice,INVOICE
+where do I report an issue iwth sign-up?,registration_problems,ACCOUNT
+can uhelp me canceling purchase {{Order Number}},cancel_order,ORDER
+how do I inform of a issue with a sign-up?,registration_problems,ACCOUNT
+help me checking what shipment methods I have,delivery_options,DELIVERY
+help to make a consumer reclamation against your business,complaint,FEEDBACK
+I have problems entering a different shipping address,set_up_shipping_address,SHIPPING
+I'm calling to lodge a claim against ur company,complaint,FEEDBACK
+i habe a problem with my pin retrieval,recover_password,ACCOUNT
+help me cancel my subscriptiopn to ur newsletter,newsletter_subscription,SUBSCRIPTION
+where could I inform of issues with payment?,payment_issue,PAYMENT
+edit info on {{Account Category}} account,edit_account,ACCOUNT
+I don't know how to reset the pwd of my user profile,recover_password,ACCOUNT
+need assistance recovering the PIN code of my account,recover_password,ACCOUNT
+I have troubles editing the address,change_shipping_address,SHIPPING
+help checking the withdrawal penalties,check_cancellation_fee,CANCEL
+i cannot see if there is anything new on my refund,track_refund,REFUND
+I don't know what I have to do to earn a few of your item,place_order,ORDER
+help me check in what cases can I ask to be refunded,check_refund_policy,REFUND
+filing consumer claim against your business,complaint,FEEDBACK
+could you help me talking with customer assistance?,contact_customer_service,CONTACT
+how can I send some feedback about a product?,review,FEEDBACK
+I cannot recover my pwd,recover_password,ACCOUNT
+see order {{Order Number}} current status,track_order,ORDER
+what do i need to do to talk to someone,contact_human_agent,CONTACT
+is there a way to submit bloody feedback for a product?,review,FEEDBACK
+use platinum account,switch_account,ACCOUNT

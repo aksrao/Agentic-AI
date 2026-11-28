@@ -1,0 +1,1801 @@
+query_id,query,ground_truth_intent,baseline_output,naive_rag_output,retrieved_context
+9,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+42,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+33,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+312,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+370,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+373,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+55,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+320,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+246,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+113,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+266,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+153,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+76,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+202,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+326,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+272,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+93,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+15,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+124,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+232,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+0,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+194,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+368,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+181,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+78,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+131,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+126,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+271,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+245,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+331,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+379,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+46,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+223,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+72,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+282,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+77,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+363,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+25,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+108,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+165,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+140,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+321,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+90,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+352,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+301,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+39,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+56,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+258,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+148,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"
+118,,N/A,"I'm sorry, but I need more information to assist you. Could you please provide some details about your query or issue?",Hello! How can I assist you today?,"# Escalation Matrix
+
+## Purpose
+Defines when and how to move a case beyond a first-line agent so customers
+get the right authority quickly without unnecessary hand-offs.
+
+## Severity Levels
+- **P1 — Critical:** confirmed account takeover, payment fraud, data breach,
+  or a widespread outage. Escalate immediately to the security or incident
+  queue; do not wait for the customer to follow up.
+- **P2 — High:** data loss risk, repeated failed resolution, high-value
+  dispute, legal or regulatory mention, or a vulnerable customer. Route to a
+  supervisor the same business day.
+- **P3 — Medium:** standard dispute above agent authority, policy exception
+  request, or a reproducible technical bug. Queue to the relevant specialist
+  team.
+- **P4 — Low:** routine question answerable with existing procedures. No
+  escalation.
+
+## Authority Limits
+First-line agents may approve refunds, goodwill credits, and shipping waivers
+up to the standard threshold. Amounts above the threshold, policy exceptions,
+and chargeback conflicts require supervisor approval.
+
+## Routing
+- Billing and payment conflicts → billing supervisor.
+- Account takeover and fraud → security queue.
+- Reproducible bugs and data loss → engineering.
+- Legal, press, or regulatory mentions → escalations lead, no substantive
+  reply until cleared.
+
+## Handing Off
+Include a concise summary, verified identity status, actions already taken,
+and the desired outcome. Tell the customer who will follow up and by when.
+Never close a case as resolved while an escalation is still open.
+"

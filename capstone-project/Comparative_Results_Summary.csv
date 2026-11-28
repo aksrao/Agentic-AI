@@ -1,0 +1,4 @@
+Architecture,Format Adherence (%),Intent Exact Match (%),Intent Fuzzy Match (%),ROUGE-1 (F1),ROUGE-L (F1),BLEU Score
+Baseline Model (Zero-Shot),N/A,N/A,N/A,0.1143,0.0571,0.0120
+Solution V1 (Naive RAG),N/A,N/A,N/A,0.1143,0.0571,0.0120
+Solution V2 (Hybrid Fine-Tuned RAG),100.00%,9.46%,12.02%,0.0256,0.0254,0.0000
