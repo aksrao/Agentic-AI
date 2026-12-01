@@ -1,0 +1,286 @@
+2026-11-29 12:46:29 | INFO | models.gemini_model | API key loaded successfully.
+2026-11-29 12:46:29 | INFO | models.gemini_model | Selected Gemini model: gemini-2.5-flash
+2026-11-29 12:46:29 | INFO | models.gemini_model | Validating access to model: gemini-2.5-flash
+2026-11-29 12:46:29 | ERROR | models.gemini_model | Gemini validation failed for model: gemini-2.5-flash
+Traceback (most recent call last):
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 4390, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/models.py", line 6204, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/models.py", line 6045, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/models.py", line 4573, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2374, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2148, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/anaconda3/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/anaconda3/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2127, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/errors.py", line 216, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'Your API key was reported as leaked. Please use another API key.', 'status': 'PERMISSION_DENIED'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/models/gemini_model.py", line 63, in validate_model_access
+    response = self.llm.invoke(
+               ^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 3765, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 540, in invoke
+    self.generate_prompt(
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1941, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1748, in generate
+    self._generate_with_cache(
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 2090, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 4394, in _generate
+    _handle_client_error(e, request)
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 387, in _handle_client_error
+    raise error_type(msg) from e
+langchain_google_genai.chat_models.GooglePermissionDeniedError: Error calling model 'gemini-2.5-flash' (PERMISSION_DENIED): 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'Your API key was reported as leaked. Please use another API key.', 'status': 'PERMISSION_DENIED'}}
+2026-11-29 12:48:19 | INFO | models.gemini_model | API key loaded successfully.
+2026-11-29 12:48:19 | INFO | models.gemini_model | Selected Gemini model: gemini-2.5-flash
+2026-11-29 12:48:19 | INFO | models.gemini_model | Validating access to model: gemini-2.5-flash
+2026-11-29 12:48:19 | ERROR | models.gemini_model | Gemini validation failed for model: gemini-2.5-flash
+Traceback (most recent call last):
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 4390, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/models.py", line 6204, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/models.py", line 6045, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/models.py", line 4573, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2374, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2148, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/anaconda3/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/anaconda3/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2127, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/errors.py", line 216, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/models/gemini_model.py", line 63, in validate_model_access
+    response = self.llm.invoke(
+               ^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 3765, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 540, in invoke
+    self.generate_prompt(
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1941, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1748, in generate
+    self._generate_with_cache(
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 2090, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 4394, in _generate
+    _handle_client_error(e, request)
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 388, in _handle_client_error
+    raise ChatGoogleGenerativeAIError(msg) from e
+langchain_google_genai.chat_models.ChatGoogleGenerativeAIError: Error calling model 'gemini-2.5-flash' (RESOURCE_EXHAUSTED): 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}
+2026-11-29 12:55:58 | INFO | models.gemini_model | API key loaded successfully.
+2026-11-29 12:55:58 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-11-29 12:55:58 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-11-29 12:55:58 | ERROR | models.gemini_model | Gemini validation failed for model: gemini-3.8-flash
+Traceback (most recent call last):
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 4390, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/models.py", line 6204, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/models.py", line 6045, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/models.py", line 4573, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2374, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2148, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/anaconda3/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/anaconda3/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2127, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/google/genai/errors.py", line 216, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/models/gemini_model.py", line 63, in validate_model_access
+    response = self.llm.invoke(
+               ^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 3765, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 540, in invoke
+    self.generate_prompt(
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1941, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1748, in generate
+    self._generate_with_cache(
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 2090, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 4394, in _generate
+    _handle_client_error(e, request)
+  File "/Users/akshayrao/dev/Agentic-AI/LLM/Agentic-Design-patterns/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 388, in _handle_client_error
+    raise ChatGoogleGenerativeAIError(msg) from e
+langchain_google_genai.chat_models.ChatGoogleGenerativeAIError: Error calling model 'gemini-3.8-flash' (RESOURCE_EXHAUSTED): 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}
+2026-11-29 13:10:38 | INFO | models.gemini_model | API key loaded successfully.
+2026-11-29 13:10:38 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-11-29 13:10:38 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-11-29 13:10:41 | INFO | models.gemini_model | API key and model access validated: gemini-3.8-flash
+2026-11-29 13:23:01 | INFO | models.gemini_model | API key loaded successfully.
+2026-11-29 13:23:01 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-11-29 13:23:01 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-11-29 13:23:04 | INFO | models.gemini_model | API key and model access validated: gemini-3.8-flash
+2026-11-29 13:24:23 | INFO | models.gemini_model | API key loaded successfully.
+2026-11-29 13:24:23 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-11-29 13:24:23 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-11-29 13:24:26 | INFO | models.gemini_model | API key and model access validated: gemini-3.8-flash
+2026-11-29 13:35:55 | INFO | models.gemini_model | API key loaded successfully.
+2026-11-29 13:35:55 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-11-29 13:35:55 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-11-29 13:35:58 | INFO | models.gemini_model | API key and model access validated: gemini-3.8-flash
+2026-11-29 13:36:23 | INFO | models.gemini_model | API key loaded successfully.
+2026-11-29 13:36:23 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-11-29 13:36:23 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-11-29 13:36:26 | INFO | models.gemini_model | API key and model access validated: gemini-3.8-flash
+2026-11-29 14:39:20 | INFO | models.gemini_model | API key loaded successfully.
+2026-11-29 14:39:20 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-11-29 14:39:21 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-11-29 14:39:23 | INFO | models.gemini_model | API key and model access validated: gemini-3.8-flash
+2026-11-29 14:39:27 | INFO | utils.token_callback | Token usage logged: input=44, output=254
+2026-11-29 14:39:31 | INFO | utils.token_callback | Token usage logged: input=70, output=256
+2026-11-29 14:46:46 | INFO | models.gemini_model | API key loaded successfully.
+2026-11-29 14:46:46 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-11-29 14:46:46 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-11-29 14:46:49 | INFO | models.gemini_model | API key and model access validated: gemini-3.8-flash
+2026-11-29 14:46:53 | INFO | utils.token_callback | Token usage logged: input=44, output=258
+2026-11-29 14:46:57 | INFO | utils.token_callback | Token usage logged: input=70, output=239
+2026-12-01 16:51:55 | INFO | models.gemini_model | API key loaded successfully.
+2026-12-01 16:51:55 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-12-01 16:51:55 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-12-01 16:52:05 | INFO | models.gemini_model | API key and model access validated: gemini-3.8-flash
+2026-12-01 16:52:13 | INFO | utils.token_callback | Token usage logged: input=334, output=396
+2026-12-01 16:52:21 | INFO | utils.token_callback | Token usage logged: input=33, output=329
+2026-12-01 16:52:58 | INFO | models.gemini_model | API key loaded successfully.
+2026-12-01 16:52:58 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-12-01 16:52:58 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-12-01 16:53:08 | INFO | models.gemini_model | API key and model access validated: gemini-3.8-flash
+2026-12-01 16:53:22 | INFO | utils.token_callback | Token usage logged: input=334, output=396
+2026-12-01 16:53:31 | INFO | utils.token_callback | Token usage logged: input=30, output=218
+2026-12-01 16:56:18 | INFO | models.gemini_model | API key loaded successfully.
+2026-12-01 16:56:18 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-12-01 16:56:18 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-12-01 16:56:24 | INFO | models.gemini_model | API key and model access validated: gemini-3.8-flash
+2026-12-01 16:56:28 | INFO | utils.token_callback | Token usage logged: input=401, output=396
+2026-12-01 16:56:35 | INFO | utils.token_callback | Token usage logged: input=104, output=396
+2026-12-01 16:58:07 | INFO | models.gemini_model | API key loaded successfully.
+2026-12-01 16:58:07 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-12-01 16:58:07 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-12-01 16:58:13 | INFO | models.gemini_model | API key and model access validated: gemini-3.8-flash
+2026-12-01 16:58:43 | INFO | models.gemini_model | API key loaded successfully.
+2026-12-01 16:58:43 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-12-01 16:58:43 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-12-01 16:58:49 | INFO | models.gemini_model | API key and model access validated: gemini-3.8-flash
+2026-12-01 16:58:54 | INFO | utils.token_callback | Token usage logged: input=401, output=396
+2026-12-01 16:59:21 | INFO | models.gemini_model | API key loaded successfully.
+2026-12-01 16:59:21 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-12-01 16:59:21 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-12-01 16:59:27 | INFO | models.gemini_model | API key and model access validated: gemini-3.8-flash
+2026-12-01 16:59:39 | INFO | utils.token_callback | Token usage logged: input=401, output=1701
+2026-12-01 21:17:14 | INFO | models.gemini_model | API key loaded successfully.
+2026-12-01 21:17:14 | INFO | models.gemini_model | Selected Gemini model: gemini-3.8-flash
+2026-12-01 21:17:14 | INFO | models.gemini_model | Validating access to model: gemini-3.8-flash
+2026-12-01 21:17:18 | INFO | models.gemini_model | API key and model access validated: gemini-3.8-flash
+2026-12-01 21:17:27 | INFO | utils.token_callback | Token usage logged: input=427, output=1536
+2026-12-01 21:17:39 | INFO | utils.token_callback | Token usage logged: input=559, output=1561
